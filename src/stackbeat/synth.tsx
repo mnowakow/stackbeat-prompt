@@ -22,7 +22,7 @@ class StackbeatSynth {
     if (this.isInitialized) return;
 
     try {
-      await this.audio.audioWorklet.addModule("/stackbeat-worker.js");
+      await this.audio.audioWorklet.addModule("./stackbeat-worker.js");
 
       this.stackbeatWorker = new AudioWorkletNode(this.audio, "stackbeat-worker");
       this.setWorker(this.stackbeatWorker);
