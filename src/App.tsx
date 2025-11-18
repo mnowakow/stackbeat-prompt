@@ -56,7 +56,7 @@ function App() {
       <div style={{ padding: "20px", maxWidth: "1200px", margin: "0 auto" }}>
         <h1>StackBeat Audio Generator</h1>
         <p style={{ color: "#666", marginBottom: "20px" }}>
-          Alllowed Symbols: <code>+ - * / % ^ & | &lt; &gt; ~ ! # $ _ @ 0-9</code>
+          Allowed Symbols: <code>+ - * / % ^ & | &lt; &gt; ~ ! # $ _ @ 0-9</code>
         </p>
 
         {!isAudioReady ? (
